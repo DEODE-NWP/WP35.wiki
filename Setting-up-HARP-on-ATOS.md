@@ -7,7 +7,7 @@ https://harphub.github.io/harp_tutorial/
 
 > `ssh -X hpc-login`
 
-> `module load proj netcdf/4.8.1 rstudio`
+> `module load proj netcdf4/4.8.1 rstudio`
 
 > ` rstudio & `
 
