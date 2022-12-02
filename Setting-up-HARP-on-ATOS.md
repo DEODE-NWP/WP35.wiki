@@ -3,11 +3,11 @@ These notes were created by adapting to ATOS installation steps described here:
 
 https://harphub.github.io/harp_tutorial/
 
-- First, connect to hpc-login, load the rstudio module, launch rstudio:
+- First, connect to hpc-login, load the proj, netcdf & rstudio module, launch rstudio:
 
 > `ssh -X hpc-login`
 
-> `module load rstudio`
+> `module load proj netcdf/4.8.1 rstudio`
 
 > ` rstudio & `
 
