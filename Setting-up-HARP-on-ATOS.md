@@ -1,4 +1,62 @@
-Instructions for starting to use HARP on ATOS.
+# Instructions for starting to use HARP on ATOS.
+These notes were created by adapting to ATOS installation steps described here:
 
-- First, connect to hpc-login and load the rstudio module
+https://harphub.github.io/harp_tutorial/
 
+- First, connect to hpc-login, load the rstudio module, launch rstudio:
+
+> `ssh -X hpc-login`
+
+> `module load rstudio`
+
+> ` rstudio & `
+
+- In the rstudio console, follow next steps:
+
+* Install the "remotes" package and use to intall harp from the github repository:
+`install.packages("remotes")`
+
+> `remotes::install_github("harphub/harp")`
+
+* If you want to follow the tutorial from the url above, you will need to download the test data:
+
+> `remotes::install_github("harphub/harpData")`
+
+* And then create a new project for the tutorial:
+
+> > Click on:
+> >  File > New Project
+
+> >Select:
+> >  - New Directory
+> >  - New Project
+
+> >Choose a directory name (e.g. harp_tutorial)
+
+> >Browse to a directory under which your project should reside
+
+> >Click on:
+> >    Create Project
+
+
+* Linking the test data to the project directory:
+
+> `install.packages("here")`
+
+> `install.packages("tidyverse")`
+
+> `library(here)`
+
+> `set_here()`
+
+Now you will create a data directory and link the contents of the harpData package to the data directory.
+
+> `dir.create(here("data"))`
+
+> `for (data_dir in c("grib", "netcdf", "vfld", "vobs")) {
+  file.symlink(from = system.file(data_dir, package = "harpData"), to = here("data"))
+}`
+
+If you were successful with these steps, you're ready to start using HARP i.e. with one of the examples in the HARP tutorial:
+
+https://harphub.github.io/harp_tutorial/interpolating-model-outputs.html
