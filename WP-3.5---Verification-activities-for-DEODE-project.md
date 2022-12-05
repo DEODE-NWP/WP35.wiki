@@ -1,7 +1,9 @@
-## Reference runs for the case studies
+### First task team meeting for WP3.5: [link to slides](https://docs.google.com/presentation/d/1jveQEoCYJBcpnzJ8Aw0p9lqu-I03cy_5B9bUmSP4D-A/edit#slide=id.g19b7527c8a4_0_10)
 
-* The list of case studies selected for capability demonstration of the DEODE prototype is located here:
+### Reference runs for the case studies:
 
-https://github.com/DEODE-NWP/WP53/wiki/Case-studies-associated-with-M330531
+>  The list of case studies selected for capability demonstration of the DEODE prototype is located [here:](https://github.com/DEODE-NWP/WP53/wiki/Case-studies-associated-with-M330531)
 
-* Some reference runs are already being produced at 2.5km resolution (look for events highlighted in blue to find details about the model configuration, output at ATOS/ECFS, etc...) 
+> Some reference runs are already being produced at 2.5km resolution (look for events highlighted in blue to find details about the model configuration, output at ATOS/ECFS, etc...) 
+
+### Topical session on verification at Contract Team Meeting, SMHI, 6-8 Dec 2022: [link to slides](https://docs.google.com/presentation/d/1jveQEoCYJBcpnzJ8Aw0p9lqu-I03cy_5B9bUmSP4D-A/edit#slide=id.g19b7527c8a4_0_10)
