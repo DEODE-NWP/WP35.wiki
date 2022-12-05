@@ -60,3 +60,11 @@ Now you will create a data directory and link the contents of the harpData packa
 If you were successful with these steps, you're ready to start using HARP i.e. with one of the examples in the HARP tutorial:
 
 https://harphub.github.io/harp_tutorial/interpolating-model-outputs.html
+
+# Link to useful HARP information
+
+* HARP github repository https://harphub.github.io/harp-training-2022/index.html
+* HARP tutorial pages https://harphub.github.io/harp_tutorial/
+* HARP online training course 2022 site https://harphub.github.io/harp-training-2022/index.html
+* HARP online training course 2022 videos https://opensource.umr-cnrm.fr/projects/accord/wiki/Harp_training_course_2022
+* Source code and man pages from HARP Spatial https://rdrr.io/github/harphub/harpSpatial/api/
