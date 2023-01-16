@@ -28,6 +28,7 @@ https://github.com/DEODE-NWP/WP53/wiki/Case-studies-associated-with-M330531
     3. Run basic point verification. Activate with RUN_POINT_VERF=yes
     4. Run complete verification set, figures, etc. Activate with RUN_POINT_VERF_LOCAL=yes
     5. Generate scorecards. Activate with SCORECARDS=yes
+    6. Open shiny web page to inspect results. Activate with SHOW_WEB=yes ( See more nstructions in last paragraph)
 
 - After running all steps, if everything went fine, you will have the following folders in your $PERM/deode_verif/cases/RegionDate folder:
 > FCTABLE where the vlfd conversions to sqlite are stored for every experiment
@@ -36,7 +37,11 @@ https://github.com/DEODE-NWP/WP53/wiki/Case-studies-associated-with-M330531
 >    ↳ verif_results. Where the .rds R data files with verification results are stored
 >    ↳ start_date-end_date. Where a big number of .png figures with verification results are stored.
 
-- The last step is deploying the harp web page for inspection of the verification results using the shiny R package. This is easilly done 
+- The last step is deploying the harp web page for inspection of the verification results using the shiny R package. You do this by setting SHOW_WEB=yes in main.sh and running. R will tell you something like this: "Listening on [http://127.0.0.1:3548]" . You can open a firefox window and type that address, but in ATOS you need to do an additional step to bridge from the atos computing host ( hpc-login, ad6-101, etc..) to the VDI host, i.e. you need to set up an ssh tunnel to this address from the Linux VDI as follows:
+      - Open a terminal from the VDI window and type:
+       >   ssh -L 3548:localhost:3548 ad6-101
+      - Here the port number (here "3548") should be the number harp returns as "Listening". The "ad6-101" should be the Atos host where you run R (probably this will be hpc-login or ecs-login)
+
 
  
 
