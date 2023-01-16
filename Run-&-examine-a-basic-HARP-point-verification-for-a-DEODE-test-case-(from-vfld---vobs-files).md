@@ -12,22 +12,32 @@ https://github.com/DEODE-NWP/WP53/wiki/Case-studies-associated-with-M330531
 
 >     ↳ $PERM/user
 >        ↳ deode_verif
->        ↳ harp-verif-scripts
+>          ↳ harp-verif-scripts (This is where the harp scripts and configuration files are located)
 >          ↳ cases
->             ↳RegionDate
+>             ↳RegionDate (This is where you put your vobs/vlfd files, and where the verification results will be stored
 >                ↳ vobs
 >                ↳ vfld
 >                    ↳ exp1
 >                    ↳ exp2
 
-- Go to $PERM/deode_verif/ and substitute all paths in main.sh and scr/config_atos.yml with your paths / experiment names, start_date and end_date, forecast lengths (fclen), frequency of observations in vobs (by_vobs_step), time between model runs (by_step), etc. Currently the script only works if there is at least 2 model runs (i.e. it might fail if start_date=end_date). If you just want to test that your harp installation works with the example in the script, you can keep vfld_path and vobs_path untouched in the script (but reproduce the folder structure above up to "RegionDate"). Currently in the script the case is "Spain20220502" which refers to a case of heavy thunderstorms in the gulf of Valencia.
+- Go to $PERM/deode_verif/harp-verif-scripts and substitute all paths in main.sh and scr/config_atos.yml with your paths / experiment names, start_date and end_date, forecast lengths (fclen), frequency of observations in vobs (by_vobs_step), time between model runs (by_step), etc. Currently the script only works if there is at least 2 model runs (i.e. it might fail if start_date=end_date). If you just want to test that your harp installation works with the example in the script, you can keep vfld_path and vobs_path untouched in the script (but reproduce the folder structure above up to "RegionDate"). Currently in the script the case is "Spain20220502" which refers to a case of heavy thunderstorms in the gulf of Valencia.
 
 - Now you're ready to run the main verification script, main.sh. This script calls to 5 different R programs which each will complete a different step of the verification process, each with dedicated variable in main.sh which can be set to yes/no to activate/deactivate every step. This is because some steps need only to be run once (i.e. conversion of vobs to sql, etc). So one good idea is to run main.sh 5 times activating each single step every time. This saves time when debugging if something goes wrong.
-1. Convert vobs to sql. Activate with RUN_VOBS2SQL=yes
-2. Convert vfld to sql. Activate with RUN_VFLD2SQL=yes
-3. Run basic point verification. Activate with RUN_POINT_VERF=yes
-4. Run complete verification set, figures, etc. Activate with RUN_POINT_VERF_LOCAL=yes
-5. Generate scorecards. Activate with SCORECARDS=yes
+    1. Convert vobs to sql. Activate with RUN_VOBS2SQL=yes
+    2. Convert vfld to sql. Activate with RUN_VFLD2SQL=yes
+    3. Run basic point verification. Activate with RUN_POINT_VERF=yes
+    4. Run complete verification set, figures, etc. Activate with RUN_POINT_VERF_LOCAL=yes
+    5. Generate scorecards. Activate with SCORECARDS=yes
+
+- After running all steps, if everything went fine, you will have the following folders in your $PERM/deode_verif/cases/RegionDate folder:
+> FCTABLE where the vlfd conversions to sqlite are stored for every experiment
+> OBSTABLE where the vobs conversions to sqlite are stored for every experiment
+> Output
+>    ↳ verif_results. Where the .rds R data files with verification results are stored
+>    ↳ start_date-end_date. Where a big number of .png figures with verification results are stored.
+
+- The last step is deploying the harp web page for inspection of the verification results using the shiny R package. This is easilly done 
+
  
 
  
