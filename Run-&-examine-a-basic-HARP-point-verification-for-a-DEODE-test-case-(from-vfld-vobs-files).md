@@ -35,14 +35,14 @@ https://github.com/DEODE-NWP/WP53/wiki/Case-studies-associated-with-M330531 .
 >     ↳ $PERM/deode_verif/cases/RegionDate
 >          ↳ FCTABLE where the vlfd conversions to sqlite are stored for every experiment
 >          ↳ OBSTABLE where the vobs conversions to sqlite are stored for every experiment
->               ↳Output
->               ↳ verif_results. Where the .rds R data files with verification results created in step 3 are stored. These are used later to feed the interactive visualization web page.
->               ↳ start_date-end_date. Where a big number of .png figures with verification results created in step 4 are stored, including maps showing station bias, etc...which are not presented in the visualization web page.
+>          ↳ output
+>            ↳ verif_results. Where the .rds R data files with verification results created in step 3 are stored. These are used later to feed the interactive visualization web page.
+>            ↳ start_date-end_date. Where a big number of .png figures with verification results created in step 4 are stored, including maps showing station bias, etc...which are not presented in the visualization web page.
 
 - The last step is deploying the harp web page for inspection of the verification results using the shiny R package. You do this by setting SHOW_WEB=yes in main.sh and running. R will tell you something like this: "Listening on [http://127.0.0.1:3548]", where 3548 is the port number that you specified in main.sh. You can open a firefox window and type that address to connect to your harp's verification, but in ATOS you need to do an additional step to bridge from the atos computing host ( hpc-login, ad6-101, etc..) to the VDI host, i.e. you need to set up an ssh tunnel to this address from the Linux VDI. Open a terminal from the VDI window and type the following command, where you must substitute 3548 with the port number you used in main.sh, and ad6-101 by the  Atos host where you run R if it's different (i.e. it might be hpc-login or ecs-login):
  > ssh -L 3548:localhost:3548 ad6-101
 
-- After opening the verification page, lookf for "Select Verification Directory" and navigate to "verif_results" to start visualizing your verification results.
+- After opening the verification page, lookf for "Select Verification Directory" and navigate to "$PERM/deode_verif/cases/RegionDate/verif_results" to start visualizing your verification results.
 
 
 
