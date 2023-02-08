@@ -7,7 +7,7 @@
 * Rework documentation and publish it here
 
 **TODO**
-* Code cleanup for publishing, either within the DEODE repo or on a separate private repo
+* Code cleanup for publishing, either within the DE_330 repo or on a separate private repo
 * Work out an interface for data I/O, use [dcmdb](https://github.com/DEODE-NWP/dcmdb) to find data
 
 **Future Plans**
