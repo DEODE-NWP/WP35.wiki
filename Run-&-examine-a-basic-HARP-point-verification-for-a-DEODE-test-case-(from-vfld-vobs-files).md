@@ -8,11 +8,11 @@ https://github.com/DEODE-NWP/WP53/wiki/Case-studies-associated-with-M330531 .
 > 
 > `cd $PERM; mkdir deode_verif; cd deode_verif; git clone https://github.com/svianaj/deode-verif-scripts.git`
 
-- The command above will create the "harp-verification-scripts" and populate it with the scripts from the git repository. Again, the following folder structure at your $PERM directory is suggested for locating vfld and vobs for every "RegionDate" case study:
+- The command above will create the folder "deode-verif-scripts" and populate it with the scripts from the git repository. Again, the following folder structure at your $PERM directory is suggested for locating vfld and vobs for every "RegionDate" case study:
 
 >     ↳ $PERM/user
 >        ↳ deode_verif
->          ↳ harp-verif-scripts (This is where the harp scripts and configuration files are located)
+>          ↳ deode-verif-scripts (This is where the harp scripts and configuration files are located)
 >          ↳ cases
 >             ↳RegionDate (This is where you put your vobs/vlfd files, and where the verification results will be stored
 >                ↳ vobs
@@ -20,7 +20,7 @@ https://github.com/DEODE-NWP/WP53/wiki/Case-studies-associated-with-M330531 .
 >                    ↳ exp1
 >                    ↳ exp2
 
-- Go to $PERM/deode_verif/harp-verif-scripts and substitute all paths in main.sh and scr/config_atos.yml with your paths, the example experiment names with the ones from your test case, the corresponding start_date and end_date, forecast lengths (fclen), frequency of observations in vobs (by_vobs_step), time between model runs (by_step), etc. Currently the script only works if there is at least 2 model runs (i.e. it might fail if start_date=end_date). If you just want to test that your harp installation works with the example in the script, you can keep vfld_path and vobs_path untouched in the script (but reproduce the folder structure above up to "RegionDate"). Currently in the script the case is "Spain20220502" which refers to a case of heavy thunderstorms in the gulf of Valencia.
+- Go to $PERM/deode_verif/deode-verif-scripts/ and substitute all paths in main.sh and scr/config_atos.yml with your paths, the example experiment names with the ones from your test case, the corresponding start_date and end_date, forecast lengths (fclen), frequency of observations in vobs (by_vobs_step), time between model runs (by_step), etc. Currently the script only works if there is at least 2 model runs (i.e. it might fail if start_date=end_date). If you just want to test that your harp installation works with the example in the script, you can keep vfld_path and vobs_path untouched in the script (but reproduce the folder structure above up to "RegionDate"). Currently in the script the case is "Spain20220502" which refers to a case of heavy thunderstorms in the gulf of Valencia.
 
 - Now you're ready to run the main verification script, main.sh. This script calls to 6 different R programs which each will complete a different step of the verification process, each with dedicated variable in main.sh which can be set to yes/no to activate/deactivate every step. This is because some steps need only to be run once (i.e. conversion of vobs to sql, etc). So one good idea (specially the first time) is to run main.sh 6 times activating each single step every time. This saves time when debugging if something goes wrong.
     1. Convert vobs to sql. Activate with RUN_VOBS2SQL=yes
