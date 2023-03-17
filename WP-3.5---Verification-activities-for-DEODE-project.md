@@ -1,3 +1,16 @@
+### General HARP point verification page for case studies are available at shinyapps.io. This free service will be used until a dedicater web server for sharing verifications is provided by WP5. For the moment, the verifications have been made only for case studies run with Harmonie, and include the reference(s) run(s) defined at dcmdb  and also some tests runs with the HR deode prototype when available
+- Dynamic HARP point verification page:
+   > [https://svianaj.shinyapps.io/plot_point_verif/](https://svianaj.shinyapps.io/plot_point_verif/)
+- Monitor-like HARP point verification pages (separated into two because shinyapps limits each web server to a maximum nr of files:
+   > [https://svianaj.shinyapps.io/plot_point_verif_local/](https://svianaj.shinyapps.io/plot_point_verif_local/)
+   > [https://svianaj.shinyapps.io/plot_point_verif_local2/](https://svianaj.shinyapps.io/plot_point_verif_local2)
+
+
+
+
+
+
+
 ### First task team meeting for WP3.5: [link to slides](https://docs.google.com/presentation/d/1jveQEoCYJBcpnzJ8Aw0p9lqu-I03cy_5B9bUmSP4D-A/edit#slide=id.g19b7527c8a4_0_10)
 
 ### Reference runs for the case studies:
