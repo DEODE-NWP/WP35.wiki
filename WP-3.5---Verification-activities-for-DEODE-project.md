@@ -5,7 +5,9 @@
    > [https://svianaj.shinyapps.io/plot_point_verif/](https://svianaj.shinyapps.io/plot_point_verif/)
 - Monitor-like HARP point verification pages (separated into three because shinyapps limits each web server to a maximum nr of files):
    > [https://svianaj.shinyapps.io/plot_point_verif_local/](https://svianaj.shinyapps.io/plot_point_verif_local1/) 
+
    > [https://svianaj.shinyapps.io/plot_point_verif_local/](https://svianaj.shinyapps.io/plot_point_verif_local2/) 
+
    > [https://svianaj.shinyapps.io/plot_point_verif_local2/](https://svianaj.shinyapps.io/plot_point_verif_local3/)
 
 
