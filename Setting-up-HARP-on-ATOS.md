@@ -21,6 +21,10 @@ https://harphub.github.io/harp_tutorial/
 * If you want to follow the tutorial from the url above, you will need to download the test data:
 
 > `remotes::install_github("harphub/harpData")`
+* Extra packages for grib & FA reading :
+
+> `remotes::install_github("harphub/Rgrib2")`
+> `remotes::install_github("harphub/Rfa")`
 
 * And then create a new project for the tutorial:
 
