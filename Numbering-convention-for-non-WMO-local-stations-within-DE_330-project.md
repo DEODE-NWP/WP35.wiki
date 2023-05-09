@@ -12,7 +12,7 @@ Iceland | 4000000 - 4099999
 Greenland | 4200000 - 4299999
 Denmark | 6000000 - 6099999
 Netherlands | 6200000 - 6299999
-Spain | 8500000 - 8099999
+Spain | 8500000 - 8999999
 
 For adding non WMO stations from other DE_330 countries, 
 the list will be expanded this way:
