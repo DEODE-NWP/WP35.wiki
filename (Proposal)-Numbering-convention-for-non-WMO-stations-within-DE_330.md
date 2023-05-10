@@ -12,10 +12,9 @@ Iceland | 4000000 - 4099999
 Greenland | 4200000 - 4299999
 Denmark | 6000000 - 6099999
 Netherlands | 6200000 - 6299999
-Spain | 8500000 - 8999999
+Spain | 8050000 - 8099999
 
-For adding non WMO stations from other DE_330 countries, 
-the list will be expanded this way:
+For adding non WMO stations from other DE_330 countries, it is proposed to expand the list this way:
 Country | identifier
 -- | --
 France | 7000000 - 7099999
@@ -26,8 +25,10 @@ Croatia | 1400000 - 1449999
 Hungary | 1200000 - 1249999
 Latvia | 2200000 - 2299999
 Slovenia | 1450000 - 1499999
-Portugal | 8000000 - 8499999
+Portugal | 8000000 - 8049999
 Bulgary | 1500000 - 1599999
 Slovakia | 1166667 - 1199999
 Poland | 1250000 - 1299999
+
+This list has been created by generating 7-digit codes taking the first two significant figures/digits of WMO's [list](https://old.wmo.int/extranet/pages/prog/www/ois/volume-a/StationIDs_Global_1509.pdf) of Station Id's by country. When the same two figures are shared by different countries, the remaining 5 figures are split between them.
 
