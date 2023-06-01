@@ -25,3 +25,6 @@
 > Some reference runs are already being produced at 2.5km resolution (look for events highlighted in blue to find details about the model configuration, output at ATOS/ECFS, etc...) 
 
 ### Topical session on verification at Contract Team Meeting, SMHI, 6-8 Dec 2022: [link to slides](https://docs.google.com/presentation/d/1jveQEoCYJBcpnzJ8Aw0p9lqu-I03cy_5B9bUmSP4D-A/edit#slide=id.g19b7527c8a4_0_10)
+
+### Session on Validation/Verification at online Contract Team Meeting, 1 Jun 2023: 
+[Harp point verification](https://docs.google.com/presentation/d/1huglIj_2vEy_n_5J6KkgeSCuCM9uaE7eg3GphknqCPU/edit?usp=sharing)
