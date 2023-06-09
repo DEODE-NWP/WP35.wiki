@@ -31,7 +31,7 @@
 [Status of Harp point verification developments](https://docs.google.com/presentation/d/1huglIj_2vEy_n_5J6KkgeSCuCM9uaE7eg3GphknqCPU/edit?usp=sharing)
 
 
-### Location of FCTABLES*sqlites for the reference runs and OBSTABLE*sqlites at ATOS and LUMI:
+### Location of FCTABLES**sqlites for the reference runs and OBSTABLE**sqlites at ATOS and LUMI:
 ATOS:
 /perm/sp3c/deode_verif/cases/{Case_study_name}/FCTABLE/{reference_exp_name}
 /perm/sp3c/deode_verif/cases/{Case_study_name}/OBSTABLE/
