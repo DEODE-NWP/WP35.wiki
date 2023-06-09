@@ -29,3 +29,13 @@
 
 ### Session on Validation/Verification at online Contract Team Meeting, 1 Jun 2023: 
 [Status of Harp point verification developments](https://docs.google.com/presentation/d/1huglIj_2vEy_n_5J6KkgeSCuCM9uaE7eg3GphknqCPU/edit?usp=sharing)
+
+
+### Location of FCTABLES*sqlites for the reference runs and OBSTABLE*sqlites at ATOS and LUMI:
+ATOS:
+/perm/sp3c/deode_verif/cases/{Case_study_name}/FCTABLE/{reference_exp_name}
+/perm/sp3c/deode_verif/cases/{Case_study_name}/OBSTABLE/
+
+LUMI:
+/scratch/project_462000140/svianaj/deode_verif/cases/{Case_study_name}/FCTABLE/{reference_exp_name}
+/scratch/project_462000140/svianaj/deode_verif/cases/{Case_study_name}/OBSTABLE/
