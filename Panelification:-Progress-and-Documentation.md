@@ -11,6 +11,8 @@
 
 **TODO**
 * Documentation
+* Move verification subdomain definition into regions.py
+* Clean up model_parameters.py and move some of the stuff to a location that makes more sense
 
 **Future Plans**
 * OPERA Data currently needs to be ordered and copied manually, an interface is being worked on but will take time.
