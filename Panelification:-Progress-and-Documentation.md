@@ -4,11 +4,13 @@
 * Migrated from Python 2 to Python 3
 * Created a Python 3 Conda environment for Panelification
 * Tested Conda environment and Panelification on ATOS with consistent results
-* Rework documentation and publish it here
+* Interfaced with DCMDB to access DEODE case data
+* Code cleanup, comments
+* Adaptive panel scaling to accomodate different aspect ratios of the maps without breaking the layout or covering parts of the precipitation fields with score and FSS plots
+* Code published: https://github.com/pscheffknecht-geosphere/panelification
 
 **TODO**
-* Code cleanup for publishing, either within the DE_330 repo or on a separate private repo
-* Work out an interface for data I/O, use [dcmdb](https://github.com/DEODE-NWP/dcmdb) to find data
+* Documentation
 
 **Future Plans**
 * OPERA Data currently needs to be ordered and copied manually, an interface is being worked on but will take time.
