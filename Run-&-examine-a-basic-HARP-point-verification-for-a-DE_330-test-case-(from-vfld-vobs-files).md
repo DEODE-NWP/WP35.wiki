@@ -9,7 +9,7 @@ https://github.com/DEODE-NWP/WP53/wiki/Case-studies-associated-with-M330531 .
 
 - Secondly, download the [svianaj/deode_harp_verification_scripts](https://github.com/svianaj/DE_330-verif-scripts) which have been adapted from [harphub/accord_verification_scripts](https://github.com/harphub/accord-verif-scripts). For a minimal modification of the existing scripts/configuration files for your case, it is suggested to do it in a folder called "deode_verif" in your $PERM:
 
-> `cd $PERM; mkdir deode_verif; cd deode_verif; git clone https://github.com/svianaj/DE_330-verif-scripts.git`
+> `cd $PERM; mkdir deode_verif; cd deode_verif; git clone https://github.com/svianaj/DE_330-verif-scripts.git .`
 
 - The command above will create the folder "deode-verif-scripts" and populate it with the scripts from the git repository. You will find in $PERM/deode_verif/main.sh the main script where you specify what steps of the verification process to run, what configuration yml file to load, etc.
 
