@@ -9,9 +9,9 @@ https://github.com/DEODE-NWP/WP53/wiki/Case-studies-associated-with-M330531 .
 
 - Secondly, download the [svianaj/deode_harp_verification_scripts](https://github.com/svianaj/DE_330-verif-scripts) which have been adapted from [harphub/accord_verification_scripts](https://github.com/harphub/accord-verif-scripts). For a minimal modification of the existing scripts/configuration files for your case, it is suggested to do it in a folder called "deode_verif" in your $PERM:
 
-> `cd $PERM; mkdir deode_verif; cd deode_verif; git clone https://github.com/svianaj/DE_330-verif-scripts.git .`
+> `cd $PERM; mkdir deode_verif; cd deode_verif; git clone https://github.com/svianaj/DE_330-verif-scripts.git . `
 
-- The command above will create the folder "deode-verif-scripts" and populate it with the scripts from the git repository. You will find in $PERM/deode_verif/main.sh the main script where you specify what steps of the verification process to run, what configuration yml file to load, etc.
+- Don't forget the "." in the last command. This way "deode_verif" will be populated with the scripts from the git repository. You will find in $PERM/deode_verif/main.sh the main script where you specify what steps of the verification process to run, what configuration yml file to load, etc.
 
 - Go to $PERM/deode_verif/config and check if a config_atos.yml_{Region_Date} exists for your case study. Substitute all paths in the file  with your own paths to vfld/vobs files model output files, etc, the experiment names with the ones from your test case, the corresponding start_date and end_date, forecast lengths (fclen), frequency of observations in vobs (by_vobs_step), time between model runs (by_step), etc. If you just want to test that your harp installation works with the example in the script, you can keep vfld_path and vobs_path untouched in the config file (check that they're still available at the paths). Create the main folder where the files for your case study will be stored $PERM/deode_verif/cases/Region_Date.
 
