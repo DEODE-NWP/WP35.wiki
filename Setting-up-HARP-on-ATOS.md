@@ -20,7 +20,9 @@ https://harphub.github.io/harp_tutorial/
 
 You will probably be asked to update other packages with dependencies. Select "update All"
 
-* Install extra packages for grib & FA reading :
+* Install extra packages for grib & FA reading
+
+(First, make sure you have the ecmwf-toolbox module loaded in your terminal (it loads eccodes, which is needed for the Rgrib2 package)):
 
 > `remotes::install_github("harphub/Rgrib2")`
 
