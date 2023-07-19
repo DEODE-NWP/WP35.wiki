@@ -14,19 +14,24 @@ https://harphub.github.io/harp_tutorial/
 - In the rstudio console, follow next steps:
 
 * Install the "remotes" package and use to intall harp from the github repository:
-`install.packages("remotes")`
+>`install.packages("remotes")`
 
 > `remotes::install_github("harphub/harp")`
 
-* Extra packages for grib & FA reading :
+You will probably be asked to update other packages with dependencies. Select "update All"
+
+* Install extra packages for grib & FA reading :
 
 > `remotes::install_github("harphub/Rgrib2")`
+
 > `remotes::install_github("harphub/Rfa")`
 
 * Extra packages useful for different tasks, i.e. deploying shiny web apps in shinyserver.io :
 
 > `install.packages("rsconnect")`
+
 > `install.packages("tidyverse")`
+
 > `install.packages("here")`
 
 * If you want to follow the tutorial from the url above, you will need to download the test data:
