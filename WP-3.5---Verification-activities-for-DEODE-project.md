@@ -37,5 +37,5 @@ ATOS:
 /perm/sp3c/deode_verif/cases/{Case_study_name}/OBSTABLE/
 
 LUMI:
-/scratch/project_462000140/svianaj/deode_verif/cases/{Case_study_name}/FCTABLE/{reference_exp_name}
-/scratch/project_462000140/svianaj/deode_verif/cases/{Case_study_name}/OBSTABLE/
+/scratch/project_465000527/svianaj/deode_verif/cases/{Case_study_name}/FCTABLE/{reference_exp_name}
+/scratch/project_465000527/svianaj/deode_verif/cases/{Case_study_name}/OBSTABLE/
