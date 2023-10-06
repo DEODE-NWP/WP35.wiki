@@ -1,20 +1,10 @@
 ### HARP point verification pages
-> General HARP point verification page for case studies are available at shinyapps.io. This free service will be used until a dedicater web server for sharing verifications is provided by WP5. For the moment, the verifications have been made only for case studies run with Harmonie, and include the reference(s) run(s) defined at dcmdb  and also some tests runs with the HR deode prototype when available:
+> General HARP point verification page for case studies are available at rahti, the web service for DE_330 provided by CSC.fi. For now, the verifications have been made only for case studies run with Harmonie, and include the reference(s) run(s) defined at dcmdb  and also some tests runs with the HR deode prototype when available.Currently we're working in making possible that any DE_330 project member can update these webs with their own HARP verification results (instructions will be available soon)
 
 - Dynamic HARP point verification page:
-   > [https://svianaj.shinyapps.io/plot_point_verif/](https://svianaj.shinyapps.io/plot_point_verif/)
-- Monitor-like HARP point verification pages (separated into three because shinyapps limits each web server to a maximum nr of files):
-   > [https://svianaj.shinyapps.io/plot_point_verif_local1/](https://svianaj.shinyapps.io/plot_point_verif_local1/) 
-
-   > [https://svianaj.shinyapps.io/plot_point_verif_local2/](https://svianaj.shinyapps.io/plot_point_verif_local2/) 
-
-   > [https://svianaj.shinyapps.io/plot_point_verif_local3/](https://svianaj.shinyapps.io/plot_point_verif_local3/)
-
-
-
-
-
-
+   > [https://harp-deode.rahtiapp.fi/](https://harp-deode.rahtiapp.fi/)
+- Monitor-like HARP point verification pages::
+   > [https://plot-point-verif-deode.rahtiapp.fi/](https://plot-point-verif-deode.rahtiapp.fi/) 
 
 ### First task team meeting for WP3.5: [link to slides](https://docs.google.com/presentation/d/1jveQEoCYJBcpnzJ8Aw0p9lqu-I03cy_5B9bUmSP4D-A/edit#slide=id.g19b7527c8a4_0_10)
 
