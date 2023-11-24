@@ -7,7 +7,7 @@ https://github.com/DEODE-NWP/WP53/wiki/Case-studies-associated-with-M330531 .
 
    b) the vfld files extracted from the forecasts (for harmonie cases), or the model output files of the experiments in grib2/FA format (for interpolating to the station list). These will be converted to FCTABLE*sqlite files by one of the steps in the verification process. For the reference runs, there's already a collection of FCTABLE*sqlite files in path /perm/sp3c/deode_verif/cases/{Region_date}/FCTABLE/{Reference_experiment_name}/{YYYY}/{MM}
 
-- Secondly, download the [svianaj/deode_harp_verification_scripts](https://github.com/svianaj/DE_330-verif-scripts) which have been adapted from [harphub/accord_verification_scripts](https://github.com/harphub/accord-verif-scripts). For a minimal modification of the existing scripts/configuration files for your case, it is suggested to do it in a folder called "deode_verif" in your $PERM:
+- Secondly, download the [DEODE-NWP/deode_harp_verification_scripts](https://github.com/DEODE-NWP/DE_330-verif-scripts) which have been adapted from [harphub/accord_verification_scripts](https://github.com/harphub/accord-verif-scripts). For a minimal modification of the existing scripts/configuration files for your case, it is suggested to do it in a folder called "deode_verif" in your $PERM:
 
 > `cd $PERM; mkdir deode_verif; cd deode_verif; git clone https://github.com/svianaj/DE_330-verif-scripts.git . `
 
