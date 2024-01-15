@@ -3,26 +3,26 @@ These notes were created by adapting to ATOS installation steps described here:
 
 https://harphub.github.io/harp_tutorial/
 
-- First, connect to hpc-login, load the proj, netcdf & rstudio module, launch rstudio:
+- First, connect to hpc-login, load the proj, netcdf & rstudio module, launch rstudio or R through command line:
 
 > `ssh -X hpc-login`
 
-> `module load proj netcdf4/4.8.1 rstudio`
+> `module load proj netcdf4 rstudio`
 
-> ` rstudio & `
+> ` rstudio & ` or ` R `
 
-- In the rstudio console, follow next steps:
+- In the rstudio console or R console, follow next steps:
 
-* Install the "remotes" package and use to intall harp from the github repository:
+* Install the "remotes" package and use to install the last tagged version of harp from the github repository:
 >`install.packages("remotes")`
 
-> `remotes::install_github("harphub/harp")`
+> `remotes::install_github("harphub/harp", ref = "v0.2.1")`
 
 You will probably be asked to update other packages with dependencies. Select "update All"
 
 * Install extra packages for grib & FA reading
 
-(First, make sure you have the ecmwf-toolbox module loaded in your terminal (it loads eccodes, which is needed for the Rgrib2 package)):
+(But first, make sure you have the ecmwf-toolbox module loaded in your terminal (it loads eccodes, which is needed for the Rgrib2 package)):
 
 > `remotes::install_github("harphub/Rgrib2")`
 
