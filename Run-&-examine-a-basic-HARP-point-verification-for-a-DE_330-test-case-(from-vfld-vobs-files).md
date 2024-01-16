@@ -24,8 +24,7 @@ https://github.com/DEODE-NWP/WP53/wiki/Case-studies-associated-with-M330531 .
     4. Run complete verification set, figures, etc. Activate with RUN_POINT_VERF_LOCAL=yes
     5. Generate scorecards (experimental). They're stored as a .png file in the /output directory. Activate with SCORECARDS=yes
     6. Open dynamic or static shiny web page to inspect results. Select one port number in SHINY_PORT variable and activate web page launch with SHOW_WEB_DYNAMIC=yes or SHOW_WEB_STATIC=yes ( See instructions printed in screen to open the web app in a web browser at Bolonia's virtual desktop).
-    7. Update shinyappsio. If you have a shinyappsio account you can upload there one of the shinyapps for point verification.
-
+   
 - After running all steps, if everything went fine, you will have the following folders in your $PERM/deode_verif/cases/RegionDate folder:
 
 >     ↳ $PERM/deode_verif/cases/Region_Date
@@ -36,10 +35,6 @@ https://github.com/DEODE-NWP/WP53/wiki/Case-studies-associated-with-M330531 .
 >            ↳ start_date-end_date. Where a big number of .png figures with verification results created in step 4 are stored, including maps showing station bias, etc...which are not presented in the visualization web page.
 
 - Dynamic page: After opening the verification page, look for "Select Verification Directory" and navigate to "$PERM/deode_verif/cases/RegionDate/verif_results" to start visualizing your verification results.
-
-
-
- 
 
  
 ![Screenshot from 2023-01-19 09-26-43](https://user-images.githubusercontent.com/89007398/213391762-61d8b7c7-3abd-43a9-955b-2df045c446ea.png)
