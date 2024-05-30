@@ -16,7 +16,7 @@ https://harphub.github.io/harp_tutorial/
 * Install the "remotes" package and use to install the last tagged version of harp from the github repository:
 >`install.packages("remotes")`
 
-> `remotes::install_github("harphub/harp", ref = "v0.2.1")`
+> `remotes::install_github("harphub/harp", ref = "v0.2.2")`
 
 You will probably be asked to update other packages with dependencies. Select "update All"
 
