@@ -3,7 +3,7 @@ These notes were created by adapting to ATOS installation steps described here:
 
 https://harphub.github.io/harp_tutorial/
 
-- First, connect to hpc-login, load the proj, netcdf & rstudio module, launch rstudio or R through command line:
+- First, connect to hpc-login with display capabilities (-X), load the proj, netcdf & rstudio module, launch rstudio or R through command line:
 
 > `ssh -X hpc-login`
 
@@ -15,6 +15,8 @@ https://harphub.github.io/harp_tutorial/
 
 * Install the "remotes" package and use to install the last tagged version of harp from the github repository:
 >`install.packages("remotes")`
+You will be asked to use a personal library path for the installation; answer "yes" and accept the path suggestion. Then select a CRAN mirror close to your location. 
+
 
 > `remotes::install_github("harphub/harp", ref = "v0.2.2")`
 
