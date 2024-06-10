@@ -15,12 +15,15 @@ https://harphub.github.io/harp_tutorial/
 
 * Install the "remotes" package and use to install the last tagged version of harp from the github repository:
 >`install.packages("remotes")`
+
 You will be asked to use a personal library path for the installation; answer "yes" and accept the path suggestion. Then select a CRAN mirror close to your location. 
 
 
 > `remotes::install_github("harphub/harp", ref = "v0.2.2")`
 
-You will probably be asked to update other packages with dependencies. Select "update All"
+If you get an error related to "GITHUB_PAT", you're probably using a github key stored in your .Renviron file. You need to unset it with Sys.unsetenv("GITHUB_PAT") to make the previous command work.
+
+You will probably be asked to update other packages with dependencies. Select "update All".
 
 * Install extra packages for grib & FA reading
 
