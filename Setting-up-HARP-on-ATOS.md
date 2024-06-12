@@ -43,6 +43,10 @@ You will probably be asked to update other packages with dependencies. Whenever 
 
 > `install.packages("arparse")`
 
+* After the installation, exit R or rstudio and launch it again. Check that the harp package can be loaded:
+
+> `library(harp)`
+
 * If you want to follow the tutorial from the url above, you will need to download the test data:
 
 > `remotes::install_github("harphub/harpData")`
