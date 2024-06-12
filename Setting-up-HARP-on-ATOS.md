@@ -3,13 +3,13 @@ These notes were created by adapting to ATOS installation steps described here:
 
 https://harphub.github.io/harp_tutorial/
 
-- First, connect to hpc-login with display capabilities (-X), load the proj, netcdf & rstudio module, launch rstudio or R through command line:
+- First, connect to hpc-login with display capabilities (-X), load the proj, netcdf & R modules, and optionally also rstudio. Suggestion: add these modules to your .bashrc. Then launch R or rstudio through command line:
 
 > `ssh -X hpc-login`
 
-> `module load proj netcdf4 rstudio`
+> `module load proj netcdf4 R rstudio`
 
-> ` rstudio & ` or ` R `
+> ` R ` or ` rstudio & `  
 
 - In the rstudio console or R console, follow next steps:
 
@@ -25,7 +25,7 @@ If you get an error related to "GITHUB_PAT", you're probably using a github key 
 
 You will probably be asked to update other packages with dependencies. Select "update All".
 
-* Install extra packages for grib & FA reading
+* Install extra packages for grib & FA reading (only in case that you need to interpolate model data to station locations)
 
 (But first, make sure you have the ecmwf-toolbox module loaded in your terminal (it loads eccodes, which is needed for the Rgrib2 package)):
 
@@ -40,6 +40,8 @@ You will probably be asked to update other packages with dependencies. Select "u
 > `install.packages("tidyverse")`
 
 > `install.packages("here")`
+
+> `install.packages("arparse")`
 
 * If you want to follow the tutorial from the url above, you will need to download the test data:
 
