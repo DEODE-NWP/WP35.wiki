@@ -23,7 +23,7 @@ You will be asked to use a personal library path for the installation; answer "y
 
 If you get an error related to "GITHUB_PAT", you're probably using a github key stored in your .Renviron file. You need to unset it with Sys.unsetenv("GITHUB_PAT") to make the previous command work.
 
-You will probably be asked to update other packages with dependencies. Select "update All".
+You will probably be asked to update other packages with dependencies. Whenever asked, select "update All".
 
 * Install extra packages for grib & FA reading (only in case that you need to interpolate model data to station locations)
 
