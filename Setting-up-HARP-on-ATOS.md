@@ -47,6 +47,8 @@ You will probably be asked to update other packages with dependencies. Whenever 
 
 > `library(harp)`
 
+* ############ The content below is optional, follow it only if you need to get to know the harp system in depth ##########
+
 * If you want to follow the tutorial from the url above, you will need to download the test data:
 
 > `remotes::install_github("harphub/harpData")`
