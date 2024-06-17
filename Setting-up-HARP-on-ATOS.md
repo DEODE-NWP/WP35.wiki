@@ -41,7 +41,7 @@ You will probably be asked to update other packages with dependencies. Whenever 
 
 > `install.packages("here")`
 
-> `install.packages("arparse")`
+> `install.packages("argparse")`
 
 * After the installation, exit R or rstudio and launch it again. Check that the harp package can be loaded:
 
